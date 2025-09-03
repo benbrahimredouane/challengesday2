@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756908081 source:c:\users\pc\desktop\challenges2\challenge2\main.c
+	<stdio.h>
+	<stdlib.h>
+
